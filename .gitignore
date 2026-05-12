@@ -1,0 +1,8 @@
+# Generator script (machine-specific npm cache path)
+generate-pdf.js
+
+# Preview screenshots
+*.png
+
+# macOS
+.DS_Store
